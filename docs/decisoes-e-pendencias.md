@@ -12,6 +12,7 @@
 | INF-03 | Hospedar API no VPS InterServer disponibilizado por um colega, Windows/IIS (em vez de Google Cloud Run) | Aprovada; implantação e validação pendentes |
 | INF-04 | Opção 1 — Hospedar frontend Angular no mesmo VPS em site IIS independente da API, em vez de hospedagem externa/CDN | Aprovada; implantação e validação pendentes |
 | PAG-01 | Mercado Pago como provedor de pagamentos | Aprovada; revisão e homologação pendentes |
+| TEC-01 | Atualizar backend ASP.NET Core de .NET 8 para .NET 10 LTS, preservando arquitetura e contratos; revisar compatibilidade dos pacotes e provedor EF | Aprovada pelo responsável em 21/12/2026; implementação e testes pendentes |
 | ARQ-01 | Preservar arquitetura, organização de pastas, disposição e nomenclatura de código em todo o projeto; revisar código existente | Aprovada |
 | ARQ-02 | Mudança arquitetural exige autorização prévia; reaproveitar código e padrões antes de criar alternativas | Diretriz registrada |
 | GOV-01 | Instruções de IA versionadas nos dois repositórios, adaptadas ao Amorzômetro | Solicitada pelo responsável |
@@ -19,7 +20,7 @@
 
 ## Configuração de hospedagem informada em 21/12/2026
 
-VPS InterServer: Windows, IIS, 8 GB RAM, 80 GB de armazenamento, processador Intel Xeon E3-1240 v5 (4 núcleos físicos/8 threads no host, vCPUs do VPS a verificar); HTTPS e isolamento de aplicação informados pelo responsável, ainda não verificados tecnicamente. Manter frontend e API em sites IIS independentes, com repositórios separados. Usar PostgreSQL e Storage no Supabase, sem transferência de dados antigos. Validar versão do Windows e runtime/Hosting Bundle, capacidade e recursos compartilhados, permissões, DNS/TLS, firewall, isolamento, backups, disponibilidade, pipelines, tarefas de background e webhooks antes de publicar. Não expor portas desnecessárias. Avaliar atualização de .NET 8 para .NET 10 LTS antes de produção; atualização ainda não aprovada. Nenhuma contratação, configuração remota ou publicação foi autorizada por estas decisões.
+VPS InterServer: Windows, IIS, 8 GB RAM, 80 GB de armazenamento, processador Intel Xeon E3-1240 v5 (4 núcleos físicos/8 threads no host, vCPUs do VPS a verificar); HTTPS e isolamento de aplicação informados pelo responsável, ainda não verificados tecnicamente. Manter frontend e API em sites IIS independentes, com repositórios separados. Usar PostgreSQL e Storage no Supabase, sem transferência de dados antigos. Validar versão do Windows e runtime/Hosting Bundle, capacidade e recursos compartilhados, permissões, DNS/TLS, firewall, isolamento, backups, disponibilidade, pipelines, tarefas de background e webhooks antes de publicar. Não expor portas desnecessárias. Atualização de .NET 8 para .NET 10 LTS autorizada (TEC-01); validar compatibilidade do Windows e Hosting Bundle antes da implantação. Nenhuma contratação, configuração remota ou publicação foi autorizada por estas decisões.
 
 ## Questões ainda não definidas / a verificar
 
