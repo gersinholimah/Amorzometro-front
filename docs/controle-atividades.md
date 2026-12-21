@@ -1,0 +1,37 @@
+# Controle de atividades — Frontend
+
+**Checkpoint inicial:** 21/12/2026. Base examinada: branch `master`, commit `59d44959017c806d89debbf879de2a24362edfc1`. Referência tecnológica: Angular 21.1.3, Angular Material 21.1.3, TypeScript 5.9, RxJS 7.8.
+
+Este documento é a fonte de acompanhamento do repositório. Conferir Git e evidências a cada retomada. Um item só fica concluído quando o critério estiver atendido; documentação e inventário não equivalem a código pronto.
+
+| Estado | Significado |
+| --- | --- |
+| Pendente | Não iniciado nesta retomada |
+| Em execução | Diagnóstico ou implementação em andamento |
+| Implementado sem teste | Código existente/alterado sem evidência de validação |
+| Validado tecnicamente | Testes e critérios técnicos documentados |
+| Homologado | Aceite operacional real do responsável |
+| Bloqueado | Dependência, acesso ou decisão registrada |
+
+## Grupos de trabalho
+
+- [x] GOV-00 — instruções AGENTS.md e documentação-base preparadas; escopo apenas documental.
+- [ ] FE-01 — inventário de telas, código, dependências, rotas, build e contratos API.
+- [ ] FE-02 — acesso, sessão, guards, tratamento de erros.
+- [ ] FE-03 — criação de página, rascunho, uploads e prévia.
+- [ ] FE-04 — pedido, plano e pagamento integrado.
+- [ ] FE-05 — área do cliente, edição, publicação e visualização.
+- [ ] FE-06 — administração, compliance e permissões.
+- [ ] FE-07 — testes integrados, UX, acessibilidade, desempenho e homologação.
+
+## Registro de evidências
+
+| Data | Grupo | Evidência | Resultado | Pendência |
+| --- | --- | --- | --- | --- |
+| 21/12/2026 | GOV-00 | Inventário GitHub da branch master, arquivos de estrutura/configuração e rotas examinados; decisões BD-01/02/03 registradas | Documentação inicial, sem alteração de código | Não foram executados build, testes, migrations ou deploy |
+
+## Próxima ação
+
+FE-01: mapear rotas/páginas, serviços, endpoints, fluxo de compra e placeholders; comparar com contratos existentes da API antes de alterar o código. Aguardar solicitação de revisão/implementação do responsável.
+
+Ao concluir sessão, registrar arquivos, estado, testes/comandos e resultados reais, SHA/PR se disponível, limitações, pendências e próximo item. Não marcar homologação com teste simulado ou sem aceite.
