@@ -30,6 +30,8 @@ Este documento é a fonte de acompanhamento do repositório. Conferir Git e evid
 | --- | --- | --- | --- | --- |
 | 21/12/2026 | GOV-00 | Inventário GitHub da branch master, arquivos de estrutura/configuração e rotas examinados; decisões BD-01/02/03 registradas | Documentação inicial, sem alteração de código | Não foram executados build, testes, migrations ou deploy |
 
+| 21/12/2026 | GOV-00 | `docs/decisoes-e-pendencias.md`, commit `faeab1d6402cf2d3e36671685af2b42ca9429229`: decisões INF-01 a INF-04 e PAG-01 aprovadas | Registro documental; API e frontend em VPS InterServer/IIS, Supabase Free, organização exclusiva, Mercado Pago | Verificação técnica do VPS, provisionamento, build, testes e deploy pendentes; sem contratação ou publicação |
+
 ## Próxima ação
 
 FE-01: mapear rotas/páginas, serviços, endpoints, fluxo de compra e placeholders; comparar com contratos existentes da API antes de alterar o código. Aguardar solicitação de revisão/implementação do responsável.
